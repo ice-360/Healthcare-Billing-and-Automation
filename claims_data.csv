@@ -1,0 +1,6 @@
+Claim_ID,Patient_ID,Patient_Age,CPT_Code,Diagnosis_Code,Claim_Amount,Insurance_Type,Claim_Date
+1001,P001,72,99213,M54.5,150.0,Private,2024-03-01
+1002,P002,16,99213,R10.9,250.0,Government,2024-03-02
+1003,P001,72,99214,R10.9,620.0,Private,2024-03-06
+1004,P003,40,99213,M79.1,300.0,Medicaid,2024-03-04
+1005,P004,35,99214,M54.5,700.0,Government,2024-03-08

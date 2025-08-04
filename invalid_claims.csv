@@ -1,0 +1,2 @@
+Claim_ID,Patient_ID,Patient_Age,CPT_Code,Diagnosis_Code,Claim_Amount,Insurance_Type,Claim_Date,rule_1,rule_2,rule_3,is_valid
+1005,P004,35,99214,M54.5,700.0,Government,2024-03-08,True,False,True,False
